@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta http-viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRIVANI ORO DENTAL HEALTH CARE | Danavai Peta, Rajamahendravaram</title>
+    <!-- Google Fonts for a clean, modern medical look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Brand Colors based on user constraints */
+            --color-primary-green: #2B8C44;
+            --color-light-green: #E8F5E9;
+            --color-white: #FFFFFF;
+            --color-black: #111111;
+            --color-text-body: #444444;
+            --color-text-muted: #666666;
+            --color-bg-light: #F8FAF8;
+            --color-accent-amber: #F59E0B; /* For stars */
+            
+            /* Typography */
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            /* Spacing */
+            --spacing-section: 80px;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text-body);
+            line-height: 1.6;
+            background-color: var(--color-white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--color-black);
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-family: var(--font-body);
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary-green);
+            color: var(--color-white);
+            box-shadow: 0 4px 6px rgba(43, 140, 68, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: #227036;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(43, 140, 68, 0.3);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-primary-green);
+            border: 2px solid var(--color-primary-green);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-primary-green);
+            color: var(--color-white);
+        }
+
+        /* Top Notification Bar */
+        .top-bar {
+            background-color: var(--color-primary-green);
+            color: var(--color-white);
+            padding: 8px 0;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-bar-contact {
+            display: flex;
+            gap: 20px;
+        }
+
+        .top-bar-contact a {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: opacity 0.2s;
+        }
+
+        .top-bar-contact a:hover {
+            opacity: 0.8;
+        }
+
+        .top-bar-hours {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Main Header Navigation */
+        .header {
+            background-color: var(--color-white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--color-black);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-tagline {
+            font-size: 0.75rem;
+            color: var(--color-primary-green);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .main-nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .main-nav a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--color-text-body);
+            transition: color 0.2s;
+        }
+
+        .main-nav a:hover {
+            color: var(--color-primary-green);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-black);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0 80px;
+            background-color: var(--color-bg-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background-color: var(--color-light-green);
+            border-bottom-left-radius: 100px;
+            z-index: 0;
+        }
+
+        .hero .container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--color-white);
+            padding: 8px 16px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            margin-bottom: 24px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .trust-badge .stars {
+            color: var(--color-accent-amber);
+            display: flex;
+            gap: 2px;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--color-black);
+        }
+
+        .hero-title span {
+            color: var(--color-primary-green);
+            display: block;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin-bottom: 30px;
+            max-width: 90%;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image-wrapper {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero-image {
+<img src="logo.png" alt="Srivani Oro Dental Health Care Logo" class="hero-image">
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-floating-card {
+            position: absolute;
+            bottom: -20px;
+            left: -30px;
+            background: var(--color-white);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 3;
+        }
+
+        .hero-floating-card i {
+            font-size: 2rem;
+            color: var(--color-primary-green);
+        }
+
+        .hfc-text h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .hfc-text p {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            margin: 0;
+        }
+
+        /* Clinic Highlights (Why Choose Us) */
+        .highlights {
+            padding: var(--spacing-section) 0;
+            background-color: var(--color-white);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .highlight-card {
+            background-color: var(--color-bg-light);
+            padding: 40px 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border-bottom: 4px solid transparent;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-5px);
+            border-bottom-color: var(--color-primary-green);
+            background-color: var(--color-white);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .highlight-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--color-light-green);
+            color: var(--color-primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+        }
+
+        .highlight-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .highlight-card p {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: var(--spacing-section) 0;
+            background-color: var(--color-bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            color: var(--color-primary-green);
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .section-desc {
+            color: var(--color-text-muted);
+            font-size: 1.05rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--color-white);
+            border-radius: 8px;
+            padding: 40px;
+            display: flex;
+            gap: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--color-primary-green);
+            flex-shrink: 0;
+        }
+
+        .service-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .service-content p {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--color-text-body);
+        }
+
+        .service-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--color-primary-green);
+            font-weight: bold;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: var(--spacing-section) 0;
+            background-color: var(--color-white);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--color-bg-light);
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid var(--color-primary-green);
+        }
+
+        .testimonial-stars {
+            color: var(--color-accent-amber);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--color-text-body);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--color-black);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .testimonial-author::before {
+            content: '';
+            width: 30px;
+            height: 1px;
+            background-color: var(--color-primary-green);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--color-primary-green);
+            color: var(--color-white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .cta-content h2 {
+            color: var(--color-white);
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-content p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background-color: var(--color-white);
+            color: var(--color-primary-green);
+        }
+
+        .btn-white:hover {
+            background-color: var(--color-bg-light);
+            color: #1a572a;
+        }
+
+        .btn-outline-white {
+            background-color: transparent;
+            color: var(--color-white);
+            border: 2px solid var(--color-white);
+        }
+
+        .btn-outline-white:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--color-black);
+            color: var(--color-white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .footer-logo .logo-name {
+            color: var(--color-white);
+        }
+
+        .footer-about {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            max-width: 300px;
+        }
+
+        .footer h4 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 30px;
+            height: 2px;
+            background-color: var(--color-primary-green);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-white);
+            padding-left: 5px;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            color: #aaaaaa;
+            font-size: 0.9rem;
+        }
+
+        .footer-contact-item i {
+            color: var(--color-primary-green);
+            font-size: 1.1rem;
+            margin-top: 3px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #222;
+            padding-top: 20px;
+            text-align: center;
+            color: #777;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero::before {
+                width: 100%;
+                height: 50%;
+                top: auto;
+                bottom: 0;
+                border-bottom-left-radius: 0;
+                border-top-left-radius: 50px;
+                border-top-right-radius: 50px;
+            }
+            .hero-content {
+                padding-top: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero-subtitle {
+                margin: 0 auto 30px;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .hero-floating-card {
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: -30px;
+                width: 80%;
+                justify-content: center;
+            }
+            .highlights-grid, .services-grid, .testimonial-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar {
+                display: none;
+            }
+            .main-nav, .header .btn-primary {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .highlights-grid, .services-grid, .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+            .service-card {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+            .service-list li {
+                text-align: left;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+/* ===== PERFECT MOBILE VIEW ===== */
+@media (max-width: 768px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Hide desktop menu */
+    .main-nav {
+        display: none;
+    }
+
+    /* Header layout */
+    .header .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .logo-name {
+        font-size: 16px;
+    }
+
+    .logo-tagline {
+        font-size: 11px;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .hero .container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .hero-title {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+        max-width: 100%;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+        margin: auto;
+    }
+
+    /* Services */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Highlights */
+    .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonials */
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Top Notification Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-contact">
+                <a href="tel:09866878904"><i class="fas fa-phone-alt"></i> 098668 78904</a>
+                <span><i class="fas fa-map-marker-alt"></i> Danavai Peta, Rajamahendravaram</span>
+            </div>
+            <div class="top-bar-hours">
+                <i class="far fa-clock"></i> We are open until 9:00 PM today
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo-area">
+                <div class="logo-text">
+                    <span class="logo-name">SRIVANI ORO</span>
+                    <span class="logo-tagline">Dental Health Care</span>
+                </div>
+            </a>
+            
+            <nav class="main-nav">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Clinic</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+
+            <a href="tel:09866878904" class="btn btn-primary" style="padding: 10px 20px;">
+                Book Appointment
+            </a>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="trust-badge">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span>4.9★ Rating (235 Reviews)</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Quality Dental Care in 
+                    <span>Rajamahendravaram</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Experience trusted, affordable, and pain-free dental treatments by experienced doctors in a strictly hygienic environment. 
+                    <strong>Save Teeth, Save Smiles.</strong>
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="tel:09866878904" class="btn btn-primary">
+                        <i class="fas fa-calendar-alt"></i> Request Appointment
+                    </a>
+                    <a href="#services" class="btn btn-outline">
+                        View Treatments
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <!-- Using a professional medical/family image -->
+                <img src="logo.png" alt="Srivani Oro Dental Health Care Logo" class="hero-image">
+               
+                <div class="hero-floating-card">
+                    <i class="fas fa-shield-heart"></i>
+                    <div class="hfc-text">
+                        <h4>Safe & Hygienic</h4>
+                        <p>100% Sterilization Protocol</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Highlights -->
+    <section class="highlights" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">Trusted by Thousands in Danavai Peta</h2>
+                <p class="section-desc">We combine years of expertise with a compassionate approach to provide you the best dental care possible.</p>
+            </div>
+            
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Experienced Doctors</h3>
+                    <p>Our team consists of highly qualified dental surgeons specialized in various fields of modern dentistry.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-pump-medical"></i>
+                    </div>
+                    <h3>Strictly Hygienic</h3>
+                    <p>We maintain international standards of sterilization. Your safety and health are our absolute priority.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-smile-beam"></i>
+                    </div>
+                    <h3>Pain-Free Treatments</h3>
+                    <p>Advanced techniques and a gentle approach ensure a comfortable, anxiety-free experience for all ages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Treatments</span>
+                <h2 class="section-title">Comprehensive Dental Care</h2>
+                <p class="section-desc">From routine checkups to complex procedures, we offer complete oral health solutions under one roof.</p>
+            </div>
+            
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>General Dental Care</h3>
+                        <p>Essential treatments to maintain your fundamental dental health and prevent future issues.</p>
+                        <ul class="service-list">
+                            <li>Comprehensive Dental Checkups</li>
+                            <li>Tooth Colored Fillings</li>
+                            <li>Professional Teeth Cleaning</li>
+                            <li>Tooth Extractions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hands-wash"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Oral Health Care</h3>
+                        <p>Focused treatments for gums and oral tissues to ensure a strong foundation for your teeth.</p>
+                        <ul class="service-list">
+                            <li>Gum Disease Treatment</li>
+                            <li>Deep Scaling & Root Planing</li>
+                            <li>Oral Hygiene Counseling</li>
+                            <li>Bad Breath Treatment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Advanced Dental Solutions</h3>
+                        <p>State-of-the-art procedures for restoring function and transforming your smile completely.</p>
+                        <ul class="service-list">
+                            <li>Root Canal Treatment (RCT)</li>
+                            <li>Dental Implants & Crowns</li>
+                            <li>Orthodontic Treatments (Braces)</li>
+                            <li>Smile Designing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-feather-alt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Pain-Free Approach</h3>
+                        <p>Specialized methods designed to make every dental visit completely comfortable.</p>
+                        <ul class="service-list">
+                            <li>Advanced Local Anesthesia</li>
+                            <li>Gentle Pediatric Dentistry</li>
+                            <li>Anxiety-Free Environment</li>
+                            <li>Post-Treatment Care</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Patient Stories</span>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-desc">Join our 235+ extremely satisfied patients who have rated us 4.9 out of 5 stars.</p>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Very polite staff and experienced doctors. The clinic is extremely neat and hygienic. They explained the problem clearly and gave the best treatment without any pain."</p>
+                    <div class="testimonial-author">Rajesh Kumar</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Got my Root Canal done here. The procedure was incredibly smooth and pain-free. Affordable pricing compared to other clinics in Danavai Peta. Highly recommended!"</p>
+                    <div class="testimonial-author">Sita Mahalakshmi</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Took my child for a checkup. The doctors are very patient and friendly. The environment doesn't feel scary like normal hospitals. Best dental care in Rajamahendravaram."</p>
+                    <div class="testimonial-author">Venkatesh Rao</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready for a Healthier Smile?</h2>
+                <p>Don't wait for the pain to start. Schedule your checkup today with Rajamahendravaram's trusted dental experts.</p>
+                <div class="cta-buttons">
+                    <a href="tel:09866878904" class="btn btn-white">
+                        <i class="fas fa-phone-alt"></i> Call 098668 78904
+                    </a>
+                    <a href="#services" class="btn btn-outline-white">
+                        Explore Services
+                    </a>
+                </div>
+                <p style="margin-top: 20px; font-size: 0.9rem; margin-bottom: 0;">
+                    <i class="far fa-clock"></i> Open Today until 9:00 PM
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div>
+                    <a href="#" class="logo-area footer-logo">
+                        <div class="logo-text">
+                            <span class="logo-name">SRIVANI ORO</span>
+                            <span class="logo-tagline">Dental Health Care</span>
+                        </div>
+                    </a>
+                    <p class="footer-about">
+                        A modern dental clinic committed to providing high-quality, affordable, and painless dental treatments in a safe and hygienic environment. Save Teeth – Save Smiles.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Clinic</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#reviews">Patient Reviews</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Visit Clinic</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Danavai Peta,<br>Rajamahendravaram,<br>Andhra Pradesh</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>098668 78904</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="far fa-clock"></i>
+                        <span>Mon - Sat: 9:00 AM - 9:00 PM<br>Sunday: By Appointment</span>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Srivani Oro Dental Health Care. All Rights Reserved.</p>
+                <p>Designed for Quality Dental Care</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
